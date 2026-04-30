@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silver Works Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Silver Works home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </span>
+        <span class="brand-name">SILVER<br />WORKS</span>
+      </a>
+      <nav class="main-nav" aria-label="Portfolio navigation">
+        <a href="#">Archive</a>
+        <a href="#" aria-current="page">Works</a>
+        <a href="#">Studio</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main class="portfolio-shell">
+      <aside class="thumbnail-column" aria-label="작업물 순서 변경">
+        <p class="side-label">Drag.</p>
+        <ol class="thumbnail-list" id="thumbnailList"></ol>
+      </aside>
+
+      <section class="stage" aria-label="겹쳐진 작업물 이미지">
+        <div class="stage-stack" id="stageStack"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
